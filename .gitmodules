@@ -1,0 +1,7 @@
+[submodule "6320936-VanLife-Frontend"]
+    path = 6320936-VanLife-Frontend
+    url = https://github.com/Khaled-AbHe/6320936-VanLife-Frontend.git
+
+[submodule "6320936-VanLife-API"]
+    path = 6320936-VanLife-API
+    url = https://github.com/Khaled-AbHe/6320936-VanLife-API.git
